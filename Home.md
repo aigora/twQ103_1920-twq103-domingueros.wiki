@@ -11,6 +11,9 @@ En el inicio de la aplicación podemos ver todas la opciones que nos da la aplic
 
 Si se selecciona un apartado que necesita registrarse saltará un aviso diciendo que antes de obtener la información deseada se debe de iniciar sesión o registrarse. De esta manera aparecerá de nuevo el menú principal para poder registrarse.
 
+
+***
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Sin_regis.PNG)
 
 En la opción de registrarse se deben rellenar unos datos simples, que se guardarán para poder acceder en otro momento. Justo después ya se podrá acceder a todas las opciones.
@@ -117,3 +120,8 @@ Este fichero contiene las reseñas que se muestran en pantalla al acceder a esta
 Este fichero se utiliza para imprimir en pantalla de manera aleatoria una actividad.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros4.png)
+
+***
+
+## CONCLUSIÓN
+Nuestra idea inicial para el trabajo era hacer una aplicación que recomendase actividades y eventos basándose en distintos filtros de zona, precio y edad. Además de distinta información sobre las actividades. Al final decidimos no incluir el filtro de edad y no pusimos la información de las actividades, pues ese fichero era mucho más complicado de manipular y no hubiésemos obtenido este resultado. Al haber prescindido esto, decidimos incluir un apartado de reseñas donde estas se pueden tanto leer como escribir, así como un apartado de novedades que muestra eventos distintos en cada momento.
