@@ -10,44 +10,60 @@ En el inicio de la aplicación podemos ver todas la opciones que nos da la aplic
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Men%C3%BA_inicial.PNG)
 
 Si se selecciona un apartado que necesita registrarse saltará un aviso diciendo que antes de obtener la información deseada se debe de iniciar sesión o registrarse. De esta manera aparecerá de nuevo el menú principal para poder registrarse.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Sin_regis.PNG)
 
 En la opción de registrarse se deben rellenar unos datos simples, que se guardarán para poder acceder en otro momento. Justo después ya se podrá acceder a todas las opciones.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Registrarse.PNG)
 
 En caso de que algún dato se introduzca mal, como unos mínimos de caracteres en la contraseña se pedirá de nuevo. Tampoco se pueden dejar datos en blanco ya que no te dejará registrarte.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Contrase%C3%B1acorta.PNG)
 
 Si se elige la opción de iniciar sesión se pedirán los datos del email y contraseña, si alguno está mal se pedirán de nuevo.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Falloiniciarsesion.PNG)
 
 Tras registrarse o iniciar sesión aparecerá una adaptación del menú.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Segundomenu.PNG)
 
 En la opción 3 te mostrará en la pantalla una actividad aleatoria de un fichero especial de actividades que irá cambiando cada vez que se entre. 
+
  ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Nuevoseventos.PNG)
 
 Si se quiere ver más cosas se debe seguir las indicaciones, se podrá ver hasta 2 eventos.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Nuevoseventos2.PNG)
 
 En la opción 4 al seleccionarla se podrán leer todas las actividades y su zona, de manera que si se quiere ver todas las posibilidades se podrá acceder en esta opción.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/todas%20las%20actividades.PNG)
 
 En el apartado 5 te llevará a un tercer menú donde se podrá seleccionar la opción de filtro.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/opcionfiltro.PNG)
 
 Si se elige el filtro de zona entonces deberás seleccionar la zona con las indicaciones que se da.
-![]()
+
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/filtrozona.jpg)
 
 Si se elige el filtro de precio entonces deberás introducir por el teclado el dinero que se quiere gastar y a continuación saldrán las actividades.
-![]()
+
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/filtroprecio.jpg)
 
 El último punto es el de reseñas se verá información guardada de comentarios de lugares que ya se han visitado y si están recomendados con una puntuación de estrellas.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Rese%C3%B1as1.PNG)
 
 Se darán dos opciones, si se quiere salir se seleccionara 0, pero si se quiere añadir alguna recomendación se introducirá por teclado el número 1. Se pedirán algunos datos y tu recomendación, y de esta manera se quedará guardada.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/rese%C3%B1as2.PNG)
 
 Si se desea salir de la aplicación, en el menú se seleccionará el número 7 y este te sacará de la aplicación.
+
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Salir.PNG)
 
+## DIAGRAMA DE FLUJO DE LA APLICACIÓN
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Diagrama%20de%20flujo%20Domingueros.pdf)
