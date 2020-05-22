@@ -78,3 +78,5 @@ Hemos incluido  la librería <stdbool.h> con el fin de facilitar la escritura y 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/MicrosoftTeams-image.png)
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/MicrosoftTeams-image%20(1).png)
+
+`<srand(time(NULL))>`
