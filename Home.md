@@ -66,4 +66,4 @@ Si se desea salir de la aplicación, en el menú se seleccionará el número 7 y
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Salir.PNG)
 
 ## DIAGRAMA DE FLUJO DE LA APLICACIÓN
-![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Diagrama%20de%20flujo%20Domingueros.pdf)
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/Diagrama%20de%20flujo%20Domingueros_page-0001.jpg)
