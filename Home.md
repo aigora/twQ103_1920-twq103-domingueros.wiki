@@ -95,21 +95,25 @@ Hemos usado una palabra clave de C como es `<typedef >` para poder dar un nombre
 
 ## FICHEROS UTILIZADOS
 1. Actividadesprecio.txt
+
 En este fichero están registradas todas las actividades con sus precios y la zona en la que se encuentran. Lo utilizamos en la opción de todas las actividades (donde imprimimos en pantalla las actividades y la zona, pero no el precio), además de en las funciones de filtrado de zona y precio.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros1.png)
 
 2.USUARIOS.txt
+
 En este fichero se guardan los distintos datos requeridos para registrarse, que después se consultan al iniciar sesión.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros2.png)
 
 3.RESEÑAS.txt
+
 Este fichero contiene las reseñas que se muestran en pantalla al acceder a esta opción. Además, en él se guardan las nuevas reseñas introducidas por el usuario.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros3.png)
 
 4.NOVEDADES_DELA_SEMANA.txt
+
 Este fichero se utiliza para imprimir en pantalla de manera aleatoria una actividad.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros4.png)
