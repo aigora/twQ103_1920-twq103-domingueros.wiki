@@ -85,6 +85,8 @@ Para completar el código es necesario añadir:  `<srand(time(NULL))>`
 Empleamos la función `<rand()>`, que calcula los número aleatorios partiendo de un número inicial, y  que haciendo cuentas saca el numero aleatorio. Para el segundo número aleatorio echa las mismas cuentas , por lo que si volvemos a ejecutar el programa salen los mismos números. Para evitar este problema usamos `<srand()>`, a la que le pasa de parámetro un número que se utilizará como número inicial para las cuentas. Como no podemos ponerle un número fijo, usamos la función `<time()>`, de manera  que el número aleatorio que se obtenga va a depender del instante de tiempo en que se ejecute el programa.
 En este caso , se escoge uno aleatoriamente entre 1 y 16, que representan cada línea del fichero. Con el objetivo de mostrar al usuario como máximo 2 eventos aleatorios del fichero.
 
+![]()
+
 ***
 
 ## FICHEROS UTILIZADOS
@@ -101,9 +103,9 @@ En este fichero se guardan los distintos datos requeridos para registrarse, que 
 3.RESEÑAS.txt
 Este fichero contiene las reseñas que se muestran en pantalla al acceder a esta opción. Además, en él se guardan las nuevas reseñas introducidas por el usuario.
 
-![]()
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros3.png)
 
 4.NOVEDADES_DELA_SEMANA.txt
 Este fichero se utiliza para imprimir en pantalla de manera aleatoria una actividad.
 
-![]()
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/ficheros4.png)
