@@ -74,3 +74,7 @@ Si se desea salir de la aplicación, en el menú se seleccionará el número 7 y
 
 ##CURIOSIDADES DE LA APLICACIÓN
 Hemos incluido  la librería <stdbool.h> con el fin de facilitar la escritura y razonamientos  mediante variables booleanas, un tipo de variable con dos valores posibles: verdadero (true) o falso (false). De esta manera, es más fácil detectar: si el usuario introduce correctamente un correo electrónico o incluso para indicar fácilmente si el correo introducido en “Iniciar sesión”  es igual a algún otro correo de una cuenta ya creada.
+
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/MicrosoftTeams-image.png)
+
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/MicrosoftTeams-image%20(1).png)
