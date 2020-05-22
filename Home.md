@@ -85,7 +85,8 @@ Para completar el código es necesario añadir:  `<srand(time(NULL))>`
 Empleamos la función `<rand()>`, que calcula los número aleatorios partiendo de un número inicial, y  que haciendo cuentas saca el numero aleatorio. Para el segundo número aleatorio echa las mismas cuentas , por lo que si volvemos a ejecutar el programa salen los mismos números. Para evitar este problema usamos `<srand()>`, a la que le pasa de parámetro un número que se utilizará como número inicial para las cuentas. Como no podemos ponerle un número fijo, usamos la función `<time()>`, de manera  que el número aleatorio que se obtenga va a depender del instante de tiempo en que se ejecute el programa.
 En este caso , se escoge uno aleatoriamente entre 1 y 16, que representan cada línea del fichero. Con el objetivo de mostrar al usuario como máximo 2 eventos aleatorios del fichero.
 
-![]()
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/srand1.png)
+![](https://github.com/aigora/twQ103_1920-twq103-domingueros/blob/master/images/srand2.png)
 
 ***
 
