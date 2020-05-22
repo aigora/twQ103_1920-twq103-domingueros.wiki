@@ -5,4 +5,4 @@ Hemos creado una aplicación turística, en la que se pueden encontrar distintas
 
 ## MODO DE EMPLEO
 En el inicio de la aplicación podemos ver todas la opciones que nos da la aplicación pero no te permite usarlas hasta que te registras o inicias sesión.
-![](/images/captura1.jpg)
+![cap1](/images/captura1.jpg)
